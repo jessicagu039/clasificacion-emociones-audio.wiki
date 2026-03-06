@@ -1,6 +1,6 @@
 # Manual de Usuario
 
-## 1. Acceso a la aplicación
+## 1. Acceso a la aplicación.
 
 Una vez que la aplicación ha sido desplegado, puedes acceder al dashboard desde cualquier navegador.
 
@@ -11,9 +11,9 @@ Al ingresar, deberías ver de inmediato el dashboard principal de la aplicación
 
 ---
 
-## 2. Guía de Uso Paso a Paso
+## 2. Guía de uso paso a paso.
 
-### Paso 1: Carga del Audio
+### Paso 1: Carga del audio.
 
 El sistema está diseñado para procesar archivos de formato **WAV** (`.wav`).
 
@@ -25,39 +25,39 @@ El sistema está diseñado para procesar archivos de formato **WAV** (`.wav`).
 <img width="1282" height="260" alt="image-1" src="https://github.com/user-attachments/assets/dcf0774e-4c60-47b0-8ea4-eb80496be82c" />
 
 
-### Paso 2: Procesamiento
+### Paso 2: Procesamiento.
 
 1. Haz clic en el botón naranja **"INICIAR ANÁLISIS"**.
 2. El botón cambia a estado de espera ("Procesando..."). En este momento, la aplicación está enviando el audio al servidor para extraer sus características acústicas y pasarlo por la red neuronal.
 3. Espera unos segundos hasta que el dashboard muestre los resultados.
 
-### Paso 3: Visualización
+### Paso 3: Visualización.
 
 El dashboard se desplazará hacia abajo para mostrar el **Panel de Resultados**, el cual está dividido en tres áreas.
 
 <img width="1285" height="679" alt="image" src="https://github.com/user-attachments/assets/b6942d43-0201-4b28-94e6-464e209db2fd" />
 
 
-## 3. Interpretación de los Resultados
+## 3. Interpretación de los resultados.
 
-### A. Emoción Predominante
+### A. Emoción predominante.
 
 Este panel muestra el resultado principal del modelo.
 
 * **Emoción:** Indica el estado de ánimo principal detectado (Alegría, Tristeza, Enojo, Miedo o Neutral) acompañado de un emoji.
 * **Precisión (%):** Indica el nivel de precisión del modelo sobre su predicción.
 
-### B. Espectrograma de Frecuencias
+### B. Espectrograma de frecuencias.
 
 Muestra un espectrograma del audio. Esta imagen es la representación visual del sonido a lo largo del tiempo, mostrando la intensidad de las frecuencias.
 
-### C. Distribución de Probabilidades
+### C. Distribución de probabilidades.
 
 Dado que la voz humana puede mezclar emociones, este gráfico de barras muestra los porcentajes distribuidos entre las 5 categorías evaluadas, permitiéndole entender si, por ejemplo, además de la emoción detectada, hubo rastros de otra emoción en la voz.
 
 ---
 
-## 4. Preguntas Frecuentes y Solución de Errores
+## 4. Preguntas frecuentes y solución de errores.
 
 * **No puedo seleccionar mi archivo de audio:**
   La aplicación solo permite seleccionar archivos con extensión `.wav`. Si tu audio está en otro formato, debes convertirlo usando una herramienta gratuita en línea antes de subirlo.
@@ -65,5 +65,5 @@ Dado que la voz humana puede mezclar emociones, este gráfico de barras muestra 
 * **El botón se queda cargando y nunca da resultado:**
   Esto indica una pérdida de comunicación con el servidor. Refresca la página web (F5) y vuelve a intentarlo. Si el error persiste, verifica que el servidor de AWS esté encendido.
 
-* **El modelo muestra baja confianza (ej. 30%):**
+* **El modelo muestra baja precisión (ejemplo: 30%):**
   Esto sucede cuando el audio tiene mucho ruido de fondo, silencios prolongados o la emoción expresada es muy ambigua. Intenta subir un audio grabado en un ambiente más silencioso.
